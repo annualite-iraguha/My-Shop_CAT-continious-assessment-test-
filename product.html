@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>My Shop - Products</title>
+</head>
+<body class="bg-[#2D9586] min-h-screen flex flex-col font-sans">
+
+    <nav class="bg-[#3B82F6] text-white px-8 py-4 flex justify-between items-center shadow-md">
+        <div class="font-bold text-lg">My Shop</div>
+        <div class="flex space-x-6 text-sm">
+            <a href="index.html" class="hover:underline">Home</a>
+            <a href="product.html" class="hover:underline">Products</a>
+            <a href="cart.html" class="hover:underline">cart</a>
+            <a href="login.html" class="hover:underline">Login</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex flex-col items-center py-10">
+        <h1 class="text-white text-5xl font-bold mb-12">Products</h1>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6 max-w-6xl w-full">
+            
+            <script>
+                for(let i=0; i<4; i++) {
+                    document.write(`
+                        <div class="bg-[#F5F1F1] rounded-sm shadow-md flex flex-col items-center pt-8 pb-2 px-4 border border-gray-200">
+                            <div class="bg-[#D1D5DB] w-24 h-24 rounded-lg mb-6"><img src="product.png" alt="Product Image" class="w-full h-full object-cover rounded-md"></div>
+                            
+                            <div class="text-center italic text-[11px] font-bold text-gray-800 leading-tight">
+                                <p>Product Name</p>
+                                <p>Price: 100$</p>
+                            </div>
+
+                            <div class="w-full mt-4 pt-2 border-t border-gray-400 text-center">
+                                <span class="italic text-[10px] font-bold text-gray-800 cursor-pointer hover:underline">Add to cart</span>
+                            </div>
+                        </div>
+                    `);
+                }
+            </script>
+
+        </div>
+    </main>
+
+    <footer class="text-white text-center py-8 text-sm opacity-90">
+        <p>© 2026 My shop. All right received</p>
+    </footer>
+
+</body>
+</html>

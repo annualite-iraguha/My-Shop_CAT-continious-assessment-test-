@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>My Shop - Login</title>
+</head>
+<body class="bg-[#2D9586] min-h-screen flex flex-col font-sans">
+
+    <nav class="bg-[#3B82F6] text-white px-8 py-4 flex justify-between items-center shadow-md">
+        <div class="font-bold text-lg">My Shop</div>
+        <div class="flex space-x-6 text-sm">
+            <a href="#" class="hover:underline">Home</a>
+            <a href="#" class="hover:underline">Products</a>
+            <a href="#" class="hover:underline">cart</a>
+            <a href="login.html" class="hover:underline">Login</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center px-4">
+        <div class="bg-white rounded-lg p-10 w-full max-w-sm shadow-2xl">
+            <h3 class="text-gray-800 text-xl font-bold mb-8">Log in</h3>
+            
+            <form action="index.html" method="POST">
+                <div class="mb-5">
+                    <label class="block text-[11px] font-semibold text-gray-500 mb-1 uppercase tracking-wide">User Name</label>
+                    <input type="text" 
+                           placeholder="Enter username"
+                           class="w-full border border-gray-300 p-3 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-[#28B463] focus:border-transparent transition-all">
+                </div>
+                
+                <div class="mb-8">
+                    <label class="block text-[11px] font-semibold text-gray-500 mb-1 uppercase tracking-wide">Password</label>
+                    <input type="password" 
+                           placeholder="••••••••"
+                           class="w-full border border-gray-300 p-3 rounded-md bg-gray-50 focus:outline-none focus:ring-2 focus:ring-[#28B463] focus:border-transparent transition-all">
+                </div>
+
+                <button type="submit" 
+                        class="w-full bg-[#28B463] text-white py-3 rounded-md font-bold text-sm uppercase tracking-widest hover:bg-green-700 active:transform active:scale-95 transition-all shadow-lg">
+                    log in
+                </button>
+            </form>
+
+            <div class="mt-6 text-center">
+                <a href="#" class="text-xs text-gray-400 hover:text-gray-600 transition">Forgot password?</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-white text-center py-8 text-sm opacity-90">
+        <p>© 2026 My shop. All right received</p>
+    </footer>
+
+</body>
+</html>

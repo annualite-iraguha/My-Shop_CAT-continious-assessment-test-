@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>My Shop - Cart</title>
+</head>
+<body class="bg-[#2D9586] min-h-screen flex flex-col font-sans">
+
+    <nav class="bg-[#2B6CB0] text-white px-8 py-4 flex justify-between items-center">
+        <div class="font-bold text-lg">My Shop</div>
+        <div class="flex space-x-6 text-sm">
+            <a href="index.html" class="hover:underline">Home</a>
+            <a href="product.html" class="hover:underline">Products</a>
+            <a href="cart.html" class="hover:underline">cart</a>
+            <a href="login.html" class="hover:underline">Login</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex flex-col items-center py-12 px-4">
+        <h1 class="text-white text-6xl font-bold mb-10">Cart</h1>
+
+        <div class="bg-white w-full max-w-4xl overflow-hidden shadow-xl">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="border-b border-gray-300">
+                        <th class="py-4 px-6 font-semibold text-gray-700">Product</th>
+                        <th class="py-4 px-6 font-semibold text-gray-700 text-center">Price</th>
+                        <th class="py-4 px-6 font-semibold text-gray-700 text-center">Quantity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b border-gray-100">
+                        <td class="py-6 px-6 flex items-center space-x-4">
+                            <div class="bg-gray-300 w-10 h-6 rounded-sm"></div>
+                            <span class="font-bold text-gray-800">Product Name</span>
+                        </td>
+                        <td class="py-6 px-6 text-center font-bold text-gray-800">$38</td>
+                        <td class="py-6 px-6 text-center">
+                            <input type="number" value="1" class="w-16 border border-gray-300 p-1 text-center rounded shadow-inner">
+                        </td>
+                    </tr>
+                    <tr class="border-b border-gray-100">
+                        <td class="py-6 px-6 flex items-center space-x-4">
+                            <div class="bg-gray-300 w-10 h-6 rounded-sm"></div>
+                            <span class="font-bold text-gray-800">Product Name</span>
+                        </td>
+                        <td class="py-6 px-6 text-center font-bold text-gray-800">$38</td>
+                        <td class="py-6 px-6 text-center">
+                            <input type="number" value="1" class="w-16 border border-gray-300 p-1 text-center rounded shadow-inner">
+                        </td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr class="bg-white border-t-2 border-gray-400">
+                        <td class="py-4 px-6 font-bold text-gray-900">Total</td>
+                        <td></td>
+                        <td class="py-4 px-6 text-right font-bold text-gray-900">
+                            $1<span class="text-xl">38</span>
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </main>
+
+    <footer class="text-white text-center py-8 text-sm">
+        <p>@ 2026 My shop. All right received</p>
+    </footer>
+
+</body>
+</html>

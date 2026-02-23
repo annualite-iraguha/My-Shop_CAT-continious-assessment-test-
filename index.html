@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>My Shop</title>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <nav class="bg-blue-600 text-white px-8 py-4 flex justify-between items-center">
+        <div class="font-bold text-lg">My Shop</div>
+        <div class="flex space-x-6 text-sm">
+            <a href="index.html" class="hover:underline">Home</a>
+            <a href="product.html" class="hover:underline">Products</a>
+            <a href="cart.html" class="hover:underline">cart</a>
+            <a href="login.html" class="hover:underline">Login</a>
+        </div>
+    </nav>
+
+    <section class="bg-[#2D9586] p-10 flex flex-col md:flex-row items-center justify-between">
+        <div class="text-white mb-10 md:mb-0 md:ml-10">
+            <h1 class="text-6xl font-bold mb-2">Big Sale</h1>
+            <h2 class="text-6xl font-bold mb-6">50% Off</h2>
+            <button class="bg-[#28B463] text-white px-10 py-3 rounded-md font-semibold hover:bg-green-700 transition">
+                Shop Now
+            </button>
+        </div>
+
+        <div class="bg-white rounded-lg p-8 w-full max-w-sm shadow-lg mr-10">
+            <h3 class="text-gray-800 font-bold mb-6">Log in</h3>
+            <div class="mb-4">
+                <label class="block text-[10px] text-gray-500 mb-1">User Name</label>
+                <input type="text" class="w-full border border-gray-300 p-2 rounded-md bg-gray-50 focus:outline-none focus:ring-1 focus:ring-green-500">
+            </div>
+            <div class="mb-6">
+                <label class="block text-[10px] text-gray-500 mb-1">Password</label>
+                <input type="password" class="w-full border border-gray-300 p-2 rounded-md bg-gray-50 focus:outline-none focus:ring-1 focus:ring-green-500">
+            </div>
+            <a href="login.html"><button class="w-full bg-[#28B463] text-white py-2 rounded-md font-bold text-sm hover:bg-green-700 transition">
+                Sign Up
+            </button></a>
+        </div>
+    </section>
+
+    <main class="max-w-6xl mx-auto py-12 px-4">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
+            <script>
+                for(let i=0; i<8; i++) {
+                    document.write(`
+                        <div class="bg-[#F5F1F1] p-4 rounded-sm shadow-sm border border-gray-200 text-center">
+                            <div class="bg-gray-300 w-24 h-24 mx-auto mb-4 rounded-md"><img src="product-image.jpg" alt="Product Image" class="w-full h-full object-cover rounded-md"></div>
+                            <p class="italic text-xs font-semibold">Product Name</p>
+                            <p class="italic text-xs font-semibold">Price: 100$</p>
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+
+        <div class="flex items-center space-x-4 mb-10">
+            <span class="text-xl font-semibold text-gray-800">Add to Cart</span>
+            <button class="bg-[#28B463] text-white px-6 py-2 rounded-md font-bold hover:bg-green-700 transition">
+                Add
+            </button>
+        </div>
+    </main>
+
+    <footer class="bg-[#2D9586] text-white text-center py-6 text-sm">
+        <p>&copy; 2026 My shop. All right received</p>
+    </footer>
+
+</body>
+</html>
